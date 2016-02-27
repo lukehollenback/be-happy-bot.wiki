@@ -7,6 +7,10 @@ In order to load a module, send BeHappyBot a private or channel message with the
 
 # Creating Modules #
 
+The framework that is exposed for the creation of modules allows for near-complete interpretation and control of the IRC protocol that BeHappyBot is using to interact with a server in a given moment.  Although there are a handful of specific details that must be implemented to create a functioning bot, the full power of Python is also available to the developer.
+
+## A Simple Example ##
+
 Below is an example of a module that will respond to any `!cheese` commands it receives with "Where!!!". 
 
 ```
@@ -36,3 +40,10 @@ def irc_command(robot, cmd, fromNick, fromHost, arguments):
 def uninit(robot):
     print "> [INFO] I guess we won't get creamy anymore"
 ```
+
+### Breakdown ###
+There are four functions that are required to be implemented, even if they don't actually do anything, for a functioning module. These functions are:
+- `init(robot)`
+- `bot_command(robot, cmd, nick, host, client, args)`
+- `irc_command(robot, cmd, fromNick, fromHost, arguments)`
+- `uninit(robot)`

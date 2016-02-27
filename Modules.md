@@ -1,0 +1,3 @@
+Modules allow you to extend the functionality of BeHappyBot. They are the mechanism through which you can turn BeHappyBot into whatever you want it to be. Modules are simple Python files that are put in the `/modules` subdirectory of the directory that BeHappyBot is installed in. Many modules are included in this repository, but they may be found elsewhere as well.
+
+In order to load a module, send BeHappyBot a private or channel message with the `!loadmod module_name`. Inversely, to unload a module, send BeHappyBot a message with the `!unloadmod module_name` command.

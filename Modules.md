@@ -32,7 +32,7 @@ def bot_command(robot, cmd, nick, host, client, args):
 
 
 ## This is called for every single IRC command that is parsed
-def irc_command(robot, cmd, fromNick, fromHost, arguments):
+def irc_command(robot, cmd, nick, host, args):
     print "> [INFO] I don't know how to cream that"
 
 
@@ -45,5 +45,7 @@ def uninit(robot):
 There are four functions that are required to be implemented, even if they don't actually do anything, for a functioning module. These functions are:
 - `init(robot)`
 - `bot_command(robot, cmd, nick, host, client, args)`
-- `irc_command(robot, cmd, fromNick, fromHost, arguments)`
+- `irc_command(robot, cmd, nick, host, args)`
 - `uninit(robot)`
+
+As you can see, every function takes a `robot` argument. This is a reference to the `BeHappyBot` instance that has the module loaded and is calling the function. Through it, one has 
